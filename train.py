@@ -120,10 +120,10 @@ def train():
             losses = []
 
 
-def load_model():
+def load_model(path="model.pt"):
     bpe = BPE.load("bpe.json")
     model = GPT(bpe.vocab_size, D_MODEL, CONTEXT_LEN, N_HEADS, N_LAYERS)
-    model.load_state_dict(torch.load("model.pt", map_location="cpu"))
+    model.load_state_dict(torch.load(path, map_location="cpu"))
     model.eval()
     return model, bpe
 

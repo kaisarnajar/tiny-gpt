@@ -1,13 +1,19 @@
 # tiny-gpt
 
-A small GPT language model written from scratch in PyTorch. It is trained on a mix of children's stories,
-educational web pages and Python code, and continues the text you start:
+A small GPT language model written from scratch in PyTorch. It is pre-trained on a mix of children's stories,
+educational web pages and Python code, then instruction-tuned to answer questions:
 
-> **Once upon a time**, there was a little girl named Lily. She loved to play with her toys and have tea parties.
-> One day, she found a big box in her room. She was very excited and wanted to see what was inside.
+> **What is the capital of France?**<br>
+> The capital of France is Paris.
+>
+> **Write a Python function to reverse a string.**
+> ```python
+> def reverse_string(s):
+>     return s[::-1]
+> ```
 
-Stories come out fluent. Web text has good grammar but made-up facts, and code has the right shape
-(indentation, `def`, `class`, `self.x = x`) but wrong logic.
+Simple questions often get good answers. With only 34M parameters, harder questions get fluent but often wrong
+answers.
 
 ## Model
 
@@ -123,6 +129,34 @@ prompts, three runs each:
 Each token gets slower as the text grows, because the model reads the whole text again for every new token.
 A KV cache would keep the time per token nearly flat.
 
+## Instruction tuning
+
+Pre-training teaches the model to continue text. Instruction tuning (supervised fine-tuning) teaches it to answer.
+`sft.py` starts from `model.pt` and saves `sft.pt`; the chat uses `sft.pt`.
+
+| | |
+|---|---|
+| data | [Alpaca-cleaned](https://huggingface.co/datasets/yahma/alpaca-cleaned) (51,760 general instructions) and [CodeAlpaca-20k](https://huggingface.co/datasets/sahil2801/CodeAlpaca-20k) (20,022 coding tasks); examples over 512 tokens dropped → 68,841 train, 1,404 validation |
+| format | `### Question:` + question + `### Answer:` + answer + `<\|endoftext\|>` |
+| loss | only on the answer and the end token; question and padding targets are −100, which the loss ignores |
+| batches | 16 examples, padded to the longest one |
+| training | 2 passes (8,606 steps), learning rate 0.0001 (100 warm-up steps, cosine to 0), bf16 on the Mac's GPU; 59 minutes of training, with three 10-minute cooling pauses at steps 2,500, 4,500 and 6,500 |
+| checkpoint | `sft_checkpoint.pt` (model, optimizer and step) every 500 steps; running `sft.py` again resumes from it |
+| log | [`logs/sft_34m.log`](logs/sft_34m.log) |
+
+| | Before (`model.pt`) | After (`sft.pt`) |
+|---|---|---|
+| answer loss on validation questions | 2.856 | **2.181** |
+| “What is the capital of France?” | repeats the question again and again | The capital of France is Paris. |
+| “Write a Python function that adds two numbers.” | repeats the question | `def add_numbers(num1, num2): return num1 + num2` |
+| “Translate 'good morning' into French.” | repeats `### Answer:` | In French, the French people are not alone. They are not alone. … |
+
+Answers above are at temperature 0. The chat uses temperature 0.7 by default: asked “What is the capital of
+France?” 20 times, it says Paris 15 times at 0.7 but only 6 times at 1.0.
+
+The tuned model forgets a little of its pre-training: validation loss rises from 1.46 to 1.67 on stories, 3.62 to
+3.84 on web text and 1.85 to 2.10 on code. That is the usual price of fine-tuning.
+
 ## How we got here
 
 The model was built one piece at a time, checking after each piece that the validation loss went down.
@@ -171,9 +205,10 @@ the two tables, or between rows of the second table that use a different tokeniz
 | `bpe.py` | byte-level BPE tokenizer; `python bpe.py` trains `bpe.json` on the first 50M characters of `data/train.txt` |
 | `model.py` | the model: `Attention`, `FFN`, `Block` and `GPT` |
 | `train.py` | tokenizes the data (cached in `data/*.npy`), trains the model and saves `model.pt` |
-| `generate.py` | continues a text token by token (`stream`), with temperature, top-k and top-p sampling |
+| `sft.py` | downloads the instruction data into `data/sft/`, fine-tunes `model.pt` to answer questions and saves `sft.pt`; resumes from `sft_checkpoint.pt` |
+| `generate.py` | generates text token by token (`stream`), with temperature, top-k and top-p sampling; `answer` wraps a question in the instruction format; `python generate.py "question"` answers with `sft.pt` |
 | `explore.py` | model report: settings, validation per source, fixed samples and next-token guesses |
-| `server.py` | web server for the chat page; streams each new piece of text with Server-Sent Events (SSE) |
+| `server.py` | web server for the chat page; answers with `sft.pt` and streams each new piece of text with Server-Sent Events (SSE) |
 | `frontend/` | the chat page (React) |
 
 ## Run
@@ -182,7 +217,8 @@ the two tables, or between rows of the second table that use a different tokeniz
 pip install -r requirements.txt
 python data.py                       # downloads about 2.7 GB and writes the data files
 python train.py                      # about 7 hours on an Apple-silicon Mac; resumes from checkpoint.pt
-python generate.py "def is_prime(n):"
+python sft.py                        # instruction tuning, about 1 hour; saves sft.pt
+python generate.py "What is photosynthesis?"
 python explore.py                    # model report, to compare models after training
 ```
 

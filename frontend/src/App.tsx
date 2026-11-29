@@ -3,7 +3,11 @@ import './App.css'
 
 type Message = { role: 'user' | 'assistant'; text: string; error?: boolean }
 
-const EXAMPLES = ['Once upon a time', 'The water cycle is', 'def is_prime(n):']
+const EXAMPLES = [
+  'What is the capital of France?',
+  'Give three tips for staying healthy.',
+  'Write a Python function that adds two numbers.',
+]
 
 export default function App() {
   const [messages, setMessages] = useState<Message[]>([])
@@ -11,7 +15,7 @@ export default function App() {
   const [loading, setLoading] = useState(false)
   const messagesRef = useRef<HTMLElement>(null)
   const [total, setTotal] = useState(0)
-  const [temperature, setTemperature] = useState(1.0)
+  const [temperature, setTemperature] = useState(0.7)
   const [topK, setTopK] = useState(0)
   const [topP, setTopP] = useState(0.9)
 
@@ -43,7 +47,7 @@ export default function App() {
         const data = await res.json()
         setMessages((m) => [...m, { role: 'assistant', text: data.error, error: true }])
       } else {
-        setMessages((m) => [...m, { role: 'assistant', text: prompt }])
+        setMessages((m) => [...m, { role: 'assistant', text: '' }])
         const reader = res.body!.pipeThrough(new TextDecoderStream()).getReader()
         let buffer = ''
         while (true) {
@@ -74,7 +78,7 @@ export default function App() {
       <main className="chat-messages" ref={messagesRef}>
         {messages.length === 0 && (
           <div className="chat-empty">
-            <p>Type the start of a story, an article or some Python code, and the model continues it.</p>
+            <p>Ask a question about anything, or ask for some Python code.</p>
             <div className="chat-examples">
               {EXAMPLES.map((example) => (
                 <button key={example} type="button" onClick={() => setInput(example)}>
@@ -86,7 +90,7 @@ export default function App() {
         )}
         {messages.map((m, i) => (
           <div key={i} className={`message message-${m.role}${m.error ? ' message-error' : ''}`}>
-            {m.text}
+            {m.text || '…'}
           </div>
         ))}
         {loading && messages[messages.length - 1].role === 'user' && (

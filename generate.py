@@ -36,15 +36,24 @@ def stream(model, bpe, prompt, temperature=1.0, top_k=0, top_p=0.9, max_new_toke
             sent = text
 
 
+def template(question):
+    return f"### Question:\n{question}\n### Answer:\n"
+
+
+def answer(model, bpe, question, **settings):
+    return stream(model, bpe, template(question), **settings)
+
+
 def generate(model, bpe, prompt, **settings):
     return prompt + "".join(stream(model, bpe, prompt, **settings))
 
 
 if __name__ == "__main__":
-    model, bpe = load_model()
-    prompts = sys.argv[1:] or ["Once upon a time", "The water cycle is", "def is_prime(n):"]
-    for prompt in prompts:
-        print(prompt, end="", flush=True)
-        for piece in stream(model, bpe, prompt):
+    model, bpe = load_model("sft.pt")
+    questions = sys.argv[1:] or ["What is the capital of France?", "Give three tips for staying healthy.",
+                                 "Write a Python function that adds two numbers."]
+    for question in questions:
+        print(f"Q: {question}\nA: ", end="", flush=True)
+        for piece in answer(model, bpe, question, temperature=0.7):
             print(piece, end="", flush=True)
         print("\n")

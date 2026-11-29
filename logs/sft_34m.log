@@ -1,0 +1,26 @@
+examples: 68,841 train, 1,404 val
+step 0  val 2.8558  (base model)
+step 500/8606  train 2.5908  val 2.4647  lr 0.000099  3.0 min
+step 1000/8606  train 2.4447  val 2.3913  lr 0.000097  6.1 min
+step 1500/8606  train 2.3801  val 2.3452  lr 0.000093  9.3 min
+step 2000/8606  train 2.3416  val 2.3102  lr 0.000088  12.5 min
+step 2500/8606  train 2.2916  val 2.2830  lr 0.000082  19.2 min
+examples: 68,841 train, 1,404 val
+resuming from step 2500
+step 3000/8606  train 2.2917  val 2.2593  lr 0.000074  3.0 min
+step 3500/8606  train 2.2712  val 2.2421  lr 0.000065  6.0 min
+step 4000/8606  train 2.2421  val 2.2253  lr 0.000057  9.1 min
+step 4500/8606  train 2.1726  val 2.2148  lr 0.000047  12.2 min
+examples: 68,841 train, 1,404 val
+resuming from step 4500
+step 5000/8606  train 2.1081  val 2.2074  lr 0.000038  3.0 min
+step 5500/8606  train 2.0977  val 2.1996  lr 0.000029  6.1 min
+step 6000/8606  train 2.1057  val 2.1931  lr 0.000021  9.2 min
+step 6500/8606  train 2.1019  val 2.1887  lr 0.000014  12.4 min
+examples: 68,841 train, 1,404 val
+resuming from step 6500
+step 7000/8606  train 2.0818  val 2.1845  lr 0.000009  3.2 min
+step 7500/8606  train 2.0720  val 2.1828  lr 0.000004  6.7 min
+step 8000/8606  train 2.0952  val 2.1816  lr 0.000001  10.3 min
+step 8500/8606  train 2.0837  val 2.1813  lr 0.000000  13.8 min
+step 8606/8606  train 2.0861  val 2.1814  lr 0.000000  14.7 min
