@@ -8,9 +8,12 @@ from train import load_model
 def stream(model, bpe, prompt, temperature=1.0, top_k=0, top_p=0.9, max_new_tokens=300):
     ids = bpe.encode(prompt)
     sent = bpe.decode(ids)
+    cache, new = [], ids
     for _ in range(max_new_tokens):
+        if not cache or len(ids) > model.context_len:
+            cache, new = [{} for _ in model.blocks], ids[-model.context_len:]
         with torch.no_grad():
-            logits = model(torch.tensor([ids[-model.context_len:]]))[0, -1]
+            logits = model(torch.tensor([new]), cache)[0, -1]
 
         if temperature == 0:
             next_id = logits.argmax().item()
@@ -30,6 +33,7 @@ def stream(model, bpe, prompt, temperature=1.0, top_k=0, top_p=0.9, max_new_toke
         if next_id == bpe.eos_id:
             break
         ids.append(next_id)
+        new = [next_id]
         text = bpe.decode(ids)
         if not text.endswith("\ufffd"):
             yield text[len(sent):]

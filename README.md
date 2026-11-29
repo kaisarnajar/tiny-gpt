@@ -90,19 +90,23 @@ Stories are the easiest (simple words, repeated patterns), web text the hardest 
 - **Time per token:** the time to generate each following token. This sets how fast the answer streams;
   1 / time per token is the speed in tokens per second.
 
-Measured with `stream()` on the Mac's CPU (Apple M6), temperature 0.8, up to 300 new tokens, for the three example
-prompts, three runs each:
+Generation uses a **KV cache**: the keys and values of every token are stored after they are computed, so each
+new token only computes its own. The first step reads the whole prompt (**prefill**) and fills the cache; every
+later step processes only the new token (**decode**). The text is exactly the same as without the cache.
 
-| | Time |
-|---|---|
-| time to first token | **5 ms** |
-| time per token, first 50 tokens | 5.5 ms (about 180 tokens per second) |
-| time per token, last 50 of 300 tokens | 23 ms (about 43 tokens per second) |
-| time per token, average over 300 tokens | **14 ms** (about 72 tokens per second) |
-| a full 300-token answer | about 4 seconds |
+Measured with `stream()` on the Mac's CPU (Apple M6), temperature 0.8, up to 300 new tokens, for three prompts,
+three runs each:
 
-Each token gets slower as the text grows, because the model reads the whole text again for every new token.
-A KV cache would keep the time per token nearly flat.
+| | Without KV cache | With KV cache |
+|---|---|---|
+| time to first token | 5 ms | **5 ms** |
+| time per token, first 50 tokens | 5.6 ms | **2.3 ms** |
+| time per token, last 50 of 300 tokens | 23.9 ms | **2.7 ms** |
+| time per token, average | 14.0 ms (72 tokens per second) | **2.6 ms (392 tokens per second)** |
+| a full 300-token answer | 4.3 seconds | **0.8 seconds** |
+
+Without the cache each token gets slower as the text grows, because the model reads the whole text again for every
+new token. With the cache the time per token stays nearly flat: **5.4 × faster** on average.
 
 ## Instruction tuning
 
@@ -219,10 +223,10 @@ the two tables, or between rows of the second table that use a different tokeniz
 |---|---|
 | `data.py` | downloads the three sources and writes `data/train.txt` and the three validation files |
 | `bpe.py` | byte-level BPE tokenizer; `python bpe.py` trains `bpe.json` on the first 50M characters of `data/train.txt` |
-| `model.py` | the model: `Attention`, `FFN`, `Block` and `GPT` |
+| `model.py` | the model: `Attention`, `FFN`, `Block` and `GPT`; attention can take a KV cache for fast generation |
 | `train.py` | tokenizes the data (cached in `data/*.npy`), trains the model and saves `model.pt` |
 | `sft.py` | downloads the instruction data into `data/sft/`, fine-tunes `model.pt` to answer questions and saves `sft.pt`; resumes from `sft_checkpoint.pt` |
-| `generate.py` | generates text token by token (`stream`), with temperature, top-k and top-p sampling; `answer` wraps a question in the instruction format; `python generate.py "question"` answers with `sft.pt` |
+| `generate.py` | generates text token by token (`stream`) with a KV cache, and temperature, top-k and top-p sampling; `answer` wraps a question in the instruction format; `python generate.py "question"` answers with `sft.pt` |
 | `explore.py` | model report: settings, validation per source, fixed samples and next-token guesses |
 | `evaluate.py` | asks both models the 100 questions in `evals/questions.json`, checks the answers (runs the code against unit tests) and saves `logs/eval_34m.json` |
 | `server.py` | web server for the chat page; answers with `sft.pt` and streams each new piece of text with Server-Sent Events (SSE) |
