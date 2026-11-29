@@ -1,19 +1,12 @@
 # tiny-gpt
 
 A small GPT language model written from scratch in PyTorch. It is pre-trained on a mix of children's stories,
-educational web pages and Python code, then instruction-tuned to answer questions:
+educational web pages and Python code, then instruction-tuned to answer questions in a small chat page:
 
-> **What is the capital of France?**<br>
-> The capital of France is Paris.
->
-> **Write a Python function to reverse a string.**
-> ```python
-> def reverse_string(s):
->     return s[::-1]
-> ```
+![The chat page answering “What is the capital of France?” and writing a reverse_string function](images/chat_answers.jpg)
 
-Simple questions often get good answers. With only 34M parameters, harder questions get fluent but often wrong
-answers.
+Simple questions often get good answers. With only 34M parameters, many facts are wrong and only very simple code
+works: see [Evaluation](#evaluation).
 
 ## Model
 
@@ -108,6 +101,10 @@ embedding (weight tying), which saves 8.4M parameters. Stored as 32-bit floats, 
 
 The loss starts at 9.8, close to a random guess among 16,384 tokens (ln 16,384 = 9.7).
 
+![Pre-training loss: train loss and validation loss for stories, web text and code over 60,000 steps](images/pretraining_loss.png)
+
+Stories are the easiest (simple words, repeated patterns), web text the hardest (facts and names cannot be guessed).
+
 ## Generation speed
 
 - **Time to first token (TTFT):** the time from sending the prompt until the first new token is ready. This is
@@ -144,6 +141,8 @@ Pre-training teaches the model to continue text. Instruction tuning (supervised 
 | checkpoint | `sft_checkpoint.pt` (model, optimizer and step) every 500 steps; running `sft.py` again resumes from it |
 | log | [`logs/sft_34m.log`](logs/sft_34m.log) |
 
+![Instruction tuning loss: validation answer loss falls from 2.86 to 2.18 over 8,606 steps](images/sft_loss.png)
+
 | | Before (`model.pt`) | After (`sft.pt`) |
 |---|---|---|
 | answer loss on validation questions | 2.856 | **2.181** |
@@ -156,6 +155,45 @@ France?” 20 times, it says Paris 15 times at 0.7 but only 6 times at 1.0.
 
 The tuned model forgets a little of its pre-training: validation loss rises from 1.46 to 1.67 on stories, 3.62 to
 3.84 on web text and 1.85 to 2.10 on code. That is the usual price of fine-tuning.
+
+## Evaluation
+
+`evaluate.py` asks both models 100 hand-written questions from [`evals/questions.json`](evals/questions.json) and
+checks the answers automatically. None of the questions is in the training data (10 that were too close to an
+Alpaca question were rephrased).
+
+| Group | Questions | Checked by |
+|---|---|---|
+| facts | 40, e.g. “What is the capital of Japan?” | the answer contains the expected word (Tokyo) |
+| instructions | 20, e.g. “List three fruits.”, “Answer yes or no: is the Earth round?” | the right form: a list with 3 items, a short answer with the right word |
+| code | 40, e.g. “Write a Python function is_prime(n) …” | the function is run against unit tests in a separate process (5-second limit) |
+
+| Model, decoding | Facts | Instructions | Code (tests pass) | Stops by itself | Repeats itself |
+|---|---|---|---|---|---|
+| base (`model.pt`), greedy | 2% | 5% | 0% | 3% | 97% |
+| base, temperature 0.7 | 5% | 15% | 0% | 4% | 92% |
+| **instruction-tuned (`sft.pt`), greedy** | **15%** | **50%** | **25%** | **92%** | **23%** |
+| instruction-tuned, temperature 0.7 | 18% | 55% | 8% | 89% | 21% |
+
+| Model | Answer loss | Stories | Web | Code |
+|---|---|---|---|---|
+| base | 2.856 | 1.459 | 3.618 | 1.847 |
+| instruction-tuned | **2.181** | 1.674 | 3.843 | 2.096 |
+
+What the numbers say:
+
+- **Instruction tuning taught the form.** The base model repeats the question in 97% of answers and almost never
+  stops; the tuned model answers, writes lists and code when asked, and stops in 92% of answers.
+- **It did not add knowledge.** Facts stay weak: “What is the capital of Japan?” gets “The capital of Japan is
+  Japan.” “Paris” works in the chat because the capital of France appears 21 times in the instruction data.
+- **Simple code works.** 10 of 40 functions pass all tests, for example `is_even`, `reverse_string`,
+  `sort_list` and `remove_duplicates`. Typical failures: `subtract` returns `a * b`, or the function gets another
+  name than the one asked for.
+- **Temperature 0.7** helps facts and instructions a little but hurts code (25% → 8%): one wrong token breaks a
+  program.
+
+Every question, answer and result is in [`logs/eval_34m.json`](logs/eval_34m.json). These numbers are the baseline
+for the next, larger model.
 
 ## How we got here
 
@@ -208,6 +246,7 @@ the two tables, or between rows of the second table that use a different tokeniz
 | `sft.py` | downloads the instruction data into `data/sft/`, fine-tunes `model.pt` to answer questions and saves `sft.pt`; resumes from `sft_checkpoint.pt` |
 | `generate.py` | generates text token by token (`stream`), with temperature, top-k and top-p sampling; `answer` wraps a question in the instruction format; `python generate.py "question"` answers with `sft.pt` |
 | `explore.py` | model report: settings, validation per source, fixed samples and next-token guesses |
+| `evaluate.py` | asks both models the 100 questions in `evals/questions.json`, checks the answers (runs the code against unit tests) and saves `logs/eval_34m.json` |
 | `server.py` | web server for the chat page; answers with `sft.pt` and streams each new piece of text with Server-Sent Events (SSE) |
 | `frontend/` | the chat page (React) |
 
@@ -220,6 +259,7 @@ python train.py                      # about 7 hours on an Apple-silicon Mac; re
 python sft.py                        # instruction tuning, about 1 hour; saves sft.pt
 python generate.py "What is photosynthesis?"
 python explore.py                    # model report, to compare models after training
+python evaluate.py                   # 100 test questions for model.pt and sft.pt, about 10 minutes
 ```
 
 The data files are not in the repository; `data.py` downloads them. `bpe.json` is in the repository, so
@@ -233,3 +273,5 @@ python server.py
 ```
 
 Then open http://localhost:8000.
+
+![The chat page with example questions and sliders for temperature, top-k and top-p](images/chat_start.jpg)

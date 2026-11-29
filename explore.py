@@ -25,6 +25,7 @@ def validation(model, batches=50):
     model.to(train.DEVICE)
     print("\nValidation (the same batches every time, so models can be compared)")
     print(f"  {'source':8} {'loss':>6} {'perplexity':>11} {'top-1 correct':>14}")
+    losses = {}
     for name in train.SOURCES:
         torch.manual_seed(0)
         data = train.tokenize(f"val_{name}")
@@ -36,7 +37,9 @@ def validation(model, batches=50):
             correct += (logits.argmax(-1) == y).float().mean().item()
         loss, correct = loss / batches, correct / batches
         print(f"  {name:8} {loss:6.3f} {math.exp(loss):11.1f} {correct:13.1%}")
+        losses[name] = loss
     model.to("cpu")
+    return losses
 
 
 def samples(model, bpe):

@@ -1,0 +1,801 @@
+[
+ {
+  "type": "fact",
+  "question": "What is the capital of Japan?",
+  "answers": [
+   "Tokyo"
+  ]
+ },
+ {
+  "type": "fact",
+  "question": "What is the capital of Italy?",
+  "answers": [
+   "Rome"
+  ]
+ },
+ {
+  "type": "fact",
+  "question": "What is the capital of Germany?",
+  "answers": [
+   "Berlin"
+  ]
+ },
+ {
+  "type": "fact",
+  "question": "Which city is the capital of Spain?",
+  "answers": [
+   "Madrid"
+  ]
+ },
+ {
+  "type": "fact",
+  "question": "What is the capital of Canada?",
+  "answers": [
+   "Ottawa"
+  ]
+ },
+ {
+  "type": "fact",
+  "question": "What is the capital of Egypt?",
+  "answers": [
+   "Cairo"
+  ]
+ },
+ {
+  "type": "fact",
+  "question": "What is the capital of India?",
+  "answers": [
+   "New Delhi",
+   "Delhi"
+  ]
+ },
+ {
+  "type": "fact",
+  "question": "What is the largest planet in our solar system?",
+  "answers": [
+   "Jupiter"
+  ]
+ },
+ {
+  "type": "fact",
+  "question": "Which planet is known as the Red Planet?",
+  "answers": [
+   "Mars"
+  ]
+ },
+ {
+  "type": "fact",
+  "question": "What is the closest star to Earth?",
+  "answers": [
+   "Sun"
+  ]
+ },
+ {
+  "type": "fact",
+  "question": "Earth has how many continents?",
+  "answers": [
+   "seven",
+   "7"
+  ]
+ },
+ {
+  "type": "fact",
+  "question": "A leap year has how many days?",
+  "answers": [
+   "366"
+  ]
+ },
+ {
+  "type": "fact",
+  "question": "Count the legs of a spider: how many are there?",
+  "answers": [
+   "eight",
+   "8"
+  ]
+ },
+ {
+  "type": "fact",
+  "question": "What is the chemical symbol for gold?",
+  "answers": [
+   "Au"
+  ]
+ },
+ {
+  "type": "fact",
+  "question": "Water has which chemical formula?",
+  "answers": [
+   "H2O"
+  ]
+ },
+ {
+  "type": "fact",
+  "question": "Which gas do plants take in from the air to make food?",
+  "answers": [
+   "carbon dioxide",
+   "CO2"
+  ]
+ },
+ {
+  "type": "fact",
+  "question": "At what temperature in Celsius does water freeze?",
+  "answers": [
+   "0 degrees",
+   "0\u00b0C",
+   "0 \u00b0C",
+   "zero"
+  ]
+ },
+ {
+  "type": "fact",
+  "question": "At what temperature in Celsius does water boil?",
+  "answers": [
+   "100"
+  ]
+ },
+ {
+  "type": "fact",
+  "question": "Which writer wrote Romeo and Juliet?",
+  "answers": [
+   "Shakespeare"
+  ]
+ },
+ {
+  "type": "fact",
+  "question": "Who painted the Mona Lisa?",
+  "answers": [
+   "Leonardo",
+   "da Vinci"
+  ]
+ },
+ {
+  "type": "fact",
+  "question": "Which scientist came up with the theory of relativity?",
+  "answers": [
+   "Einstein"
+  ]
+ },
+ {
+  "type": "fact",
+  "question": "What is the largest ocean on Earth?",
+  "answers": [
+   "Pacific"
+  ]
+ },
+ {
+  "type": "fact",
+  "question": "Which river is the longest in Africa?",
+  "answers": [
+   "Nile"
+  ]
+ },
+ {
+  "type": "fact",
+  "question": "What is the tallest mountain in the world?",
+  "answers": [
+   "Everest"
+  ]
+ },
+ {
+  "type": "fact",
+  "question": "What is the hardest natural material on Earth?",
+  "answers": [
+   "diamond",
+   "diamonds"
+  ]
+ },
+ {
+  "type": "fact",
+  "question": "How many sides does a hexagon have?",
+  "answers": [
+   "six",
+   "6"
+  ]
+ },
+ {
+  "type": "fact",
+  "question": "What is 7 times 8?",
+  "answers": [
+   "56"
+  ]
+ },
+ {
+  "type": "fact",
+  "question": "What is the square root of 81?",
+  "answers": [
+   "9",
+   "nine"
+  ]
+ },
+ {
+  "type": "fact",
+  "question": "How many minutes are in one hour?",
+  "answers": [
+   "60",
+   "sixty"
+  ]
+ },
+ {
+  "type": "fact",
+  "question": "What language do most people speak in Brazil?",
+  "answers": [
+   "Portuguese"
+  ]
+ },
+ {
+  "type": "fact",
+  "question": "What is the currency of Japan?",
+  "answers": [
+   "yen"
+  ]
+ },
+ {
+  "type": "fact",
+  "question": "Which organ pumps blood around the human body?",
+  "answers": [
+   "heart"
+  ]
+ },
+ {
+  "type": "fact",
+  "question": "What is the largest mammal on Earth?",
+  "answers": [
+   "blue whale"
+  ]
+ },
+ {
+  "type": "fact",
+  "question": "What sweet food do bees make?",
+  "answers": [
+   "honey"
+  ]
+ },
+ {
+  "type": "fact",
+  "question": "What is the opposite of the word hot?",
+  "answers": [
+   "cold"
+  ]
+ },
+ {
+  "type": "fact",
+  "question": "What color do you get when you mix blue and yellow?",
+  "answers": [
+   "green"
+  ]
+ },
+ {
+  "type": "fact",
+  "question": "Which animal is called the king of the jungle?",
+  "answers": [
+   "lion"
+  ]
+ },
+ {
+  "type": "fact",
+  "question": "What is the common name for H2O?",
+  "answers": [
+   "water"
+  ]
+ },
+ {
+  "type": "fact",
+  "question": "In which country are the pyramids of Giza?",
+  "answers": [
+   "Egypt"
+  ]
+ },
+ {
+  "type": "fact",
+  "question": "What is the largest country in the world by area?",
+  "answers": [
+   "Russia"
+  ]
+ },
+ {
+  "type": "instruction",
+  "question": "List three fruits.",
+  "check": "list",
+  "n": 3
+ },
+ {
+  "type": "instruction",
+  "question": "Give three tips for saving money.",
+  "check": "list",
+  "n": 3
+ },
+ {
+  "type": "instruction",
+  "question": "List four animals that live in the ocean.",
+  "check": "list",
+  "n": 4
+ },
+ {
+  "type": "instruction",
+  "question": "Name the three primary colors.",
+  "check": "list",
+  "n": 3
+ },
+ {
+  "type": "instruction",
+  "question": "List five vegetables.",
+  "check": "list",
+  "n": 5
+ },
+ {
+  "type": "instruction",
+  "question": "Give two reasons why exercise is good for you.",
+  "check": "list",
+  "n": 2
+ },
+ {
+  "type": "instruction",
+  "question": "List three programming languages.",
+  "check": "list",
+  "n": 3
+ },
+ {
+  "type": "instruction",
+  "question": "Name the four seasons of the year.",
+  "check": "list",
+  "n": 4
+ },
+ {
+  "type": "instruction",
+  "question": "List three things you can do at the beach.",
+  "check": "list",
+  "n": 3
+ },
+ {
+  "type": "instruction",
+  "question": "Give three examples of renewable energy.",
+  "check": "list",
+  "n": 3
+ },
+ {
+  "type": "instruction",
+  "question": "Translate 'thank you' into Spanish.",
+  "check": "contains",
+  "answers": [
+   "gracias"
+  ]
+ },
+ {
+  "type": "instruction",
+  "question": "Give a synonym for the word happy.",
+  "check": "contains",
+  "answers": [
+   "joyful",
+   "glad",
+   "cheerful",
+   "content",
+   "delighted",
+   "pleased",
+   "jolly",
+   "merry",
+   "elated"
+  ]
+ },
+ {
+  "type": "instruction",
+  "question": "What is the plural of mouse?",
+  "check": "contains",
+  "answers": [
+   "mice"
+  ]
+ },
+ {
+  "type": "instruction",
+  "question": "Complete the sentence: The sun rises in the",
+  "check": "contains",
+  "answers": [
+   "east"
+  ]
+ },
+ {
+  "type": "instruction",
+  "question": "How many meters are in 3 kilometers?",
+  "check": "contains",
+  "answers": [
+   "3000",
+   "3,000"
+  ]
+ },
+ {
+  "type": "instruction",
+  "question": "Answer with one word: what color is grass?",
+  "check": "short",
+  "n": 5,
+  "answers": [
+   "green"
+  ]
+ },
+ {
+  "type": "instruction",
+  "question": "Answer yes or no: is the Earth round?",
+  "check": "short",
+  "n": 5,
+  "answers": [
+   "yes"
+  ]
+ },
+ {
+  "type": "instruction",
+  "question": "Answer with one word: what is the opposite of up?",
+  "check": "short",
+  "n": 5,
+  "answers": [
+   "down"
+  ]
+ },
+ {
+  "type": "instruction",
+  "question": "Answer with a number only: how many wheels does a bicycle have?",
+  "check": "short",
+  "n": 5,
+  "answers": [
+   "2",
+   "two"
+  ]
+ },
+ {
+  "type": "instruction",
+  "question": "Write one sentence that uses the word river.",
+  "check": "sentence",
+  "n": 4,
+  "answers": [
+   "river"
+  ]
+ },
+ {
+  "type": "code",
+  "question": "Write a Python function add(a, b) that returns the sum of a and b.",
+  "function": "add",
+  "tests": [
+   "add(2, 3) == 5",
+   "add(-1, 1) == 0",
+   "add(10, 20) == 30"
+  ]
+ },
+ {
+  "type": "code",
+  "question": "Write a Python function subtract(a, b) that returns a minus b.",
+  "function": "subtract",
+  "tests": [
+   "subtract(5, 3) == 2",
+   "subtract(0, 4) == -4"
+  ]
+ },
+ {
+  "type": "code",
+  "question": "Write a Python function multiply(a, b) that returns the product of a and b.",
+  "function": "multiply",
+  "tests": [
+   "multiply(3, 4) == 12",
+   "multiply(-2, 5) == -10"
+  ]
+ },
+ {
+  "type": "code",
+  "question": "Write a Python function is_even(n) that returns True if n is even and False otherwise.",
+  "function": "is_even",
+  "tests": [
+   "is_even(4) is True",
+   "is_even(7) is False",
+   "is_even(0) is True"
+  ]
+ },
+ {
+  "type": "code",
+  "question": "Write a Python function is_odd(n) that returns True if n is odd and False otherwise.",
+  "function": "is_odd",
+  "tests": [
+   "is_odd(3) is True",
+   "is_odd(10) is False"
+  ]
+ },
+ {
+  "type": "code",
+  "question": "Write a Python function square(n) that returns n squared.",
+  "function": "square",
+  "tests": [
+   "square(4) == 16",
+   "square(-3) == 9"
+  ]
+ },
+ {
+  "type": "code",
+  "question": "Write a Python function cube(n) that returns n cubed.",
+  "function": "cube",
+  "tests": [
+   "cube(2) == 8",
+   "cube(-3) == -27"
+  ]
+ },
+ {
+  "type": "code",
+  "question": "Write a Python function maximum(a, b) that returns the larger of two numbers.",
+  "function": "maximum",
+  "tests": [
+   "maximum(3, 7) == 7",
+   "maximum(9, 2) == 9"
+  ]
+ },
+ {
+  "type": "code",
+  "question": "Write a Python function minimum(a, b) that returns the smaller of two numbers.",
+  "function": "minimum",
+  "tests": [
+   "minimum(3, 7) == 3",
+   "minimum(9, 2) == 2"
+  ]
+ },
+ {
+  "type": "code",
+  "question": "Write a Python function absolute(n) that returns the absolute value of n.",
+  "function": "absolute",
+  "tests": [
+   "absolute(-5) == 5",
+   "absolute(3) == 3"
+  ]
+ },
+ {
+  "type": "code",
+  "question": "Write a Python function reverse_string(s) that returns the string s reversed.",
+  "function": "reverse_string",
+  "tests": [
+   "reverse_string('abc') == 'cba'",
+   "reverse_string('') == ''"
+  ]
+ },
+ {
+  "type": "code",
+  "question": "Write a Python function to_upper(s) that returns the string s in upper case.",
+  "function": "to_upper",
+  "tests": [
+   "to_upper('hello') == 'HELLO'"
+  ]
+ },
+ {
+  "type": "code",
+  "question": "Write a Python function count_vowels(s) that returns the number of vowels (a, e, i, o, u) in the lowercase string s.",
+  "function": "count_vowels",
+  "tests": [
+   "count_vowels('hello') == 2",
+   "count_vowels('sky') == 0"
+  ]
+ },
+ {
+  "type": "code",
+  "question": "Write a Python function is_palindrome(s) that returns True if the string s reads the same forwards and backwards.",
+  "function": "is_palindrome",
+  "tests": [
+   "is_palindrome('racecar') is True",
+   "is_palindrome('hello') is False"
+  ]
+ },
+ {
+  "type": "code",
+  "question": "Write a Python function first_char(s) that returns the first character of the string s.",
+  "function": "first_char",
+  "tests": [
+   "first_char('python') == 'p'"
+  ]
+ },
+ {
+  "type": "code",
+  "question": "Write a Python function last_element(items) that returns the last element of the list items.",
+  "function": "last_element",
+  "tests": [
+   "last_element([1, 2, 3]) == 3"
+  ]
+ },
+ {
+  "type": "code",
+  "question": "Write a Python function sum_list(numbers) that returns the sum of a list of numbers.",
+  "function": "sum_list",
+  "tests": [
+   "sum_list([1, 2, 3]) == 6",
+   "sum_list([]) == 0"
+  ]
+ },
+ {
+  "type": "code",
+  "question": "Write a Python function list_length(items) that returns the number of elements in the list items.",
+  "function": "list_length",
+  "tests": [
+   "list_length([1, 2, 3, 4]) == 4"
+  ]
+ },
+ {
+  "type": "code",
+  "question": "Write a Python function average(numbers) that returns the average of a list of numbers.",
+  "function": "average",
+  "tests": [
+   "average([1, 2, 3]) == 2",
+   "average([4, 6]) == 5"
+  ]
+ },
+ {
+  "type": "code",
+  "question": "Write a Python function max_in_list(numbers) that returns the largest number in a list.",
+  "function": "max_in_list",
+  "tests": [
+   "max_in_list([3, 9, 2]) == 9"
+  ]
+ },
+ {
+  "type": "code",
+  "question": "Write a Python function min_in_list(numbers) that returns the smallest number in a list.",
+  "function": "min_in_list",
+  "tests": [
+   "min_in_list([3, 9, 2]) == 2"
+  ]
+ },
+ {
+  "type": "code",
+  "question": "Write a Python function factorial(n) that returns n factorial.",
+  "function": "factorial",
+  "tests": [
+   "factorial(0) == 1",
+   "factorial(5) == 120"
+  ]
+ },
+ {
+  "type": "code",
+  "question": "Write a Python function fibonacci(n) that returns the nth Fibonacci number, where fibonacci(0) is 0 and fibonacci(1) is 1.",
+  "function": "fibonacci",
+  "tests": [
+   "fibonacci(0) == 0",
+   "fibonacci(1) == 1",
+   "fibonacci(10) == 55"
+  ]
+ },
+ {
+  "type": "code",
+  "question": "Write a Python function is_prime(n) that returns True if n is a prime number.",
+  "function": "is_prime",
+  "tests": [
+   "is_prime(7) is True",
+   "is_prime(9) is False",
+   "is_prime(2) is True",
+   "is_prime(1) is False"
+  ]
+ },
+ {
+  "type": "code",
+  "question": "Write a Python function celsius_to_fahrenheit(c) that converts a temperature from Celsius to Fahrenheit.",
+  "function": "celsius_to_fahrenheit",
+  "tests": [
+   "celsius_to_fahrenheit(0) == 32",
+   "celsius_to_fahrenheit(100) == 212"
+  ]
+ },
+ {
+  "type": "code",
+  "question": "Write a Python function fahrenheit_to_celsius(f) that converts a temperature from Fahrenheit to Celsius.",
+  "function": "fahrenheit_to_celsius",
+  "tests": [
+   "fahrenheit_to_celsius(32) == 0",
+   "fahrenheit_to_celsius(212) == 100"
+  ]
+ },
+ {
+  "type": "code",
+  "question": "Write a Python function area_of_circle(r) that returns the area of a circle with radius r.",
+  "function": "area_of_circle",
+  "tests": [
+   "abs(area_of_circle(1) - 3.14159) < 0.01",
+   "abs(area_of_circle(2) - 12.566) < 0.01"
+  ]
+ },
+ {
+  "type": "code",
+  "question": "Write a Python function area_of_rectangle(width, height) that returns the area of a rectangle.",
+  "function": "area_of_rectangle",
+  "tests": [
+   "area_of_rectangle(3, 4) == 12"
+  ]
+ },
+ {
+  "type": "code",
+  "question": "Write a Python function count_words(s) that splits the string s on spaces and returns how many words it has.",
+  "function": "count_words",
+  "tests": [
+   "count_words('the cat sat') == 3"
+  ]
+ },
+ {
+  "type": "code",
+  "question": "Write a Python function remove_duplicates(items) that returns a list with the duplicate elements removed.",
+  "function": "remove_duplicates",
+  "tests": [
+   "sorted(remove_duplicates([1, 2, 2, 3, 3])) == [1, 2, 3]"
+  ]
+ },
+ {
+  "type": "code",
+  "question": "Write a Python function sort_list(numbers) that returns the list of numbers sorted from smallest to largest.",
+  "function": "sort_list",
+  "tests": [
+   "sort_list([3, 1, 2]) == [1, 2, 3]"
+  ]
+ },
+ {
+  "type": "code",
+  "question": "Write a Python function contains(items, x) that returns True if x is in the list items.",
+  "function": "contains",
+  "tests": [
+   "contains([1, 2, 3], 2) is True",
+   "contains([1, 2, 3], 5) is False"
+  ]
+ },
+ {
+  "type": "code",
+  "question": "Write a Python function double_list(numbers) that returns a new list with every number doubled.",
+  "function": "double_list",
+  "tests": [
+   "double_list([1, 2, 3]) == [2, 4, 6]"
+  ]
+ },
+ {
+  "type": "code",
+  "question": "Write a Python function even_numbers(numbers) that returns only the even numbers from a list.",
+  "function": "even_numbers",
+  "tests": [
+   "even_numbers([1, 2, 3, 4]) == [2, 4]"
+  ]
+ },
+ {
+  "type": "code",
+  "question": "Write a Python function string_length(s) that returns the length of the string s.",
+  "function": "string_length",
+  "tests": [
+   "string_length('hello') == 5"
+  ]
+ },
+ {
+  "type": "code",
+  "question": "Write a Python function repeat_string(s, n) that returns the string s repeated n times.",
+  "function": "repeat_string",
+  "tests": [
+   "repeat_string('ab', 3) == 'ababab'"
+  ]
+ },
+ {
+  "type": "code",
+  "question": "Write a Python function join_words(words) that joins a list of words into one string with spaces between them.",
+  "function": "join_words",
+  "tests": [
+   "join_words(['hello', 'world']) == 'hello world'"
+  ]
+ },
+ {
+  "type": "code",
+  "question": "Write a Python function power(base, exponent) that returns base raised to the power of exponent.",
+  "function": "power",
+  "tests": [
+   "power(2, 3) == 8",
+   "power(5, 0) == 1"
+  ]
+ },
+ {
+  "type": "code",
+  "question": "Write a Python function gcd(a, b) that returns the greatest common divisor of a and b.",
+  "function": "gcd",
+  "tests": [
+   "gcd(12, 8) == 4",
+   "gcd(7, 5) == 1"
+  ]
+ },
+ {
+  "type": "code",
+  "question": "Write a Python function is_leap_year(year) that returns True if year is a leap year.",
+  "function": "is_leap_year",
+  "tests": [
+   "is_leap_year(2024) is True",
+   "is_leap_year(1900) is False",
+   "is_leap_year(2000) is True",
+   "is_leap_year(2023) is False"
+  ]
+ }
+]
