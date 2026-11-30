@@ -2,3 +2,5 @@ parameters: 125,173,760
 tokens: 5,545,125,030 train, device: mps
 step 100  train 9.3289  lr 0.000030  tokens 0.003B  0.23 h
 step 200  train 7.7223  lr 0.000060  tokens 0.007B  0.46 h
+step 300  train 6.9634  lr 0.000090  tokens 0.010B  0.69 h
+step 400  train 6.4854  lr 0.000120  tokens 0.013B  0.92 h
