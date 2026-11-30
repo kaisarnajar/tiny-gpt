@@ -14,3 +14,8 @@ parameters: 125,173,760
 tokens: 5,545,125,030 train, device: mps
 step 500  train 6.0630  lr 0.000150  tokens 0.016B  0.16 h
 step 600  train 5.8570  lr 0.000180  tokens 0.020B  0.39 h
+step 645  stopped
+resuming from step 645
+parameters: 125,173,760
+tokens: 5,545,125,030 train, device: mps
+step 700  train 5.6380  lr 0.000210  tokens 0.023B  0.13 h
