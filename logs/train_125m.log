@@ -19,3 +19,5 @@ resuming from step 645
 parameters: 125,173,760
 tokens: 5,545,125,030 train, device: mps
 step 700  train 5.6380  lr 0.000210  tokens 0.023B  0.13 h
+step 754  break for 15 minutes
+step 800  train 5.5076  lr 0.000240  tokens 0.026B  0.61 h
