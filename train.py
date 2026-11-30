@@ -30,6 +30,7 @@ BREAK_MINUTES = 10
 MODEL = "model_125m.pt"
 CHECKPOINT = "checkpoint_125m.pt"
 LOG = "logs/train_125m.log"
+STOP = "stop"
 VAL = {
     "python": ["python"],
     "code": ["javascript", "typescript", "java", "c", "cpp", "go", "rust", "shell", "sql", "html", "css", "yaml",
@@ -151,6 +152,10 @@ def train():
             val_text = f", val loss {sum(val_loss.values()) / len(val_loss):.2f}" if val_loss else ""
             push(f"Train 125M: step {step:,}, {seen / 1e9:.2f}B tokens{val_text}")
             last_save = time.time()
+            if os.path.exists(STOP):
+                os.remove(STOP)
+                print(f"step {step}  stopped", flush=True)
+                return
             if time.time() - work_start >= WORK_MINUTES * 60:
                 print(f"step {step}  break for {BREAK_MINUTES} minutes", flush=True)
                 time.sleep(BREAK_MINUTES * 60)
