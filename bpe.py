@@ -104,12 +104,16 @@ class BPE:
 
 
 if __name__ == "__main__":
-    vocab_size = int(sys.argv[1]) if len(sys.argv) > 1 else 16384
-    text = open("data/train.txt").read(50_000_000)
+    import data
+    vocab_size = int(sys.argv[1]) if len(sys.argv) > 1 else 32768
+    chars = int(sys.argv[2]) if len(sys.argv) > 2 else 300_000_000
+    total = sum(data.TOKENS.values())
+    text = "".join(open(f"data/text/train_{source}.txt").read(int(chars * n / total))
+                   for source, n in data.TOKENS.items())
     bpe = BPE()
     bpe.train(text, vocab_size)
-    bpe.save("bpe.json")
+    bpe.save(f"bpe_{vocab_size // 1024}k.json")
     print(f"trained on {len(text):,} characters, vocab size {bpe.vocab_size}")
-    for sample in ["Once upon a time, there was a little girl named Lily.",
-                   "The water cycle describes how water moves.", "def add(a, b):\n    return a + b"]:
+    for sample in ["def add(a, b):\n    return a + b", "for (let i = 0; i < items.length; i++) {",
+                   "SELECT name, COUNT(*) FROM users GROUP BY name;", "git commit -m \"Fix the login bug\""]:
         print(repr(sample), "->", [bpe.decode([i]) for i in bpe.encode(sample)])

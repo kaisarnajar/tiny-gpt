@@ -1,0 +1,23 @@
+trained on 300,000,000 characters, vocab size 32768
+'def add(a, b):\n    return a + b' -> ['def', ' add', '(', 'a', ',', ' b', '):', '\n   ', ' return', ' a', ' +', ' b']
+'for (let i = 0; i < items.length; i++) {' -> ['for', ' (', 'let', ' i', ' =', ' 0', ';', ' i', ' <', ' items', '.', 'length', ';', ' i', '++)', ' {']
+'SELECT name, COUNT(*) FROM users GROUP BY name;' -> ['SELECT', ' name', ',', ' COUNT', '(*)', ' FROM', ' users', ' GROUP', ' BY', ' name', ';']
+'git commit -m "Fix the login bug"' -> ['git', ' commit', ' -', 'm', ' "', 'Fix', ' the', ' login', ' bug', '"']
+      832.34 real       829.24 user         2.48 sys
+         14068400128  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+             1101764  page reclaims
+                   8  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                  33  voluntary context switches
+              136321  involuntary context switches
+       4870755151603  instructions retired
+       3968498489232  cycles elapsed
+         13623175512  peak memory footprint

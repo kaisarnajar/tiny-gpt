@@ -1,0 +1,30 @@
+python            989,306 docs   4.40B chars ~ 1.10B tokens (target 1.10B)  val 9,992 docs
+javascript        341,381 docs   1.00B chars ~ 0.25B tokens (target 0.25B)  val 3,449 docs
+typescript        250,816 docs   0.60B chars ~ 0.15B tokens (target 0.15B)  val 2,533 docs
+java              205,095 docs   0.80B chars ~ 0.20B tokens (target 0.20B)  val 2,072 docs
+c                  82,874 docs   0.40B chars ~ 0.10B tokens (target 0.10B)  val 837 docs
+cpp                64,260 docs   0.40B chars ~ 0.10B tokens (target 0.10B)  val 649 docs
+go                 77,272 docs   0.32B chars ~ 0.08B tokens (target 0.08B)  val 781 docs
+rust               49,469 docs   0.28B chars ~ 0.07B tokens (target 0.07B)  val 499 docs
+shell             157,947 docs   0.24B chars ~ 0.06B tokens (target 0.06B)  val 1,596 docs
+sql                69,972 docs   0.24B chars ~ 0.06B tokens (target 0.06B)  val 707 docs
+html               17,514 docs   0.12B chars ~ 0.03B tokens (target 0.03B)  val 176 docs
+css                22,486 docs   0.08B chars ~ 0.02B tokens (target 0.02B)  val 228 docs
+yaml               85,580 docs   0.08B chars ~ 0.02B tokens (target 0.02B)  val 864 docs
+dockerfile         49,870 docs   0.04B chars ~ 0.01B tokens (target 0.01B)  val 504 docs
+markdown          232,493 docs   0.83B chars ~ 0.21B tokens (target 0.25B)  val 2,348 docs
+notebooks         109,609 docs   0.86B chars ~ 0.22B tokens (target 0.25B)  val 1,107 docs
+issues            662,351 docs   1.20B chars ~ 0.30B tokens (target 0.30B)  val 6,691 docs
+Traceback (most recent call last):
+  File "/Users/kaisarahmadnajar/Desktop/Experiments/tiny-gpt/data.py", line 183, in <module>
+    prepare(source, seen)
+  File "/Users/kaisarahmadnajar/Desktop/Experiments/tiny-gpt/data.py", line 158, in prepare
+    for text in documents(source):
+                ^^^^^^^^^^^^^^^^^
+  File "/Users/kaisarahmadnajar/Desktop/Experiments/tiny-gpt/data.py", line 139, in documents
+    yield commit(text)
+          ^^^^^^^^^^^^
+  File "/Users/kaisarahmadnajar/Desktop/Experiments/tiny-gpt/data.py", line 103, in commit
+    before, rest = text.removeprefix("<commit_before>").split("<commit_msg>", 1)
+    ^^^^^^^^^^^^
+ValueError: not enough values to unpack (expected 2, got 1)

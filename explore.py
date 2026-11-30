@@ -1,5 +1,6 @@
 import math
 
+import numpy as np
 import torch
 
 import train
@@ -24,19 +25,19 @@ def settings(model, bpe):
 def validation(model, batches=50):
     model.to(train.DEVICE)
     print("\nValidation (the same batches every time, so models can be compared)")
-    print(f"  {'source':8} {'loss':>6} {'perplexity':>11} {'top-1 correct':>14}")
+    print(f"  {'source':13} {'loss':>6} {'perplexity':>11} {'top-1 correct':>14}")
     losses = {}
-    for name in train.SOURCES:
-        torch.manual_seed(0)
-        data = train.tokenize(f"val_{name}")
+    for name, sources in train.VAL.items():
+        generator = torch.Generator().manual_seed(0)
+        data = np.concatenate([train.tokens(f"val_{s}") for s in sources])
         loss, correct = 0, 0
         for _ in range(batches):
-            x, y = train.get_batch(data)
+            x, y = train.get_batch(data, generator)
             logits = model(x).float()
             loss += torch.nn.functional.cross_entropy(logits.flatten(0, 1), y.flatten()).item()
             correct += (logits.argmax(-1) == y).float().mean().item()
         loss, correct = loss / batches, correct / batches
-        print(f"  {name:8} {loss:6.3f} {math.exp(loss):11.1f} {correct:13.1%}")
+        print(f"  {name:13} {loss:6.3f} {math.exp(loss):11.1f} {correct:13.1%}")
         losses[name] = loss
     model.to("cpu")
     return losses
@@ -58,7 +59,7 @@ def next_tokens(model, bpe, text, k=8):
 
 
 if __name__ == "__main__":
-    model, bpe = train.load_model()
+    model, bpe = train.load_model(train.MODEL)
     settings(model, bpe)
     validation(model)
     samples(model, bpe)
