@@ -25,3 +25,5 @@ step 863  break for 15 minutes
 step 900  train 5.3526  lr 0.000270  tokens 0.029B  1.09 h
 step 972  break for 15 minutes
 step 1000  train 5.1758  lr 0.000300  tokens 0.033B  1.57 h
+step 1081  break for 15 minutes
+step 1100  train 5.0570  lr 0.000330  tokens 0.036B  2.05 h
