@@ -34,3 +34,5 @@ step 1300  train 4.6495  lr 0.000390  tokens 0.043B  3.02 h
 step 1400  train 4.3906  lr 0.000420  tokens 0.046B  3.25 h
 step 1408  break for 15 minutes
 step 1500  train 4.2132  lr 0.000450  tokens 0.049B  3.73 h
+step 1517  break for 15 minutes
+step 1600  train 4.0689  lr 0.000480  tokens 0.052B  4.21 h
