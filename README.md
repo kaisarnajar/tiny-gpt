@@ -49,6 +49,26 @@ residual connections, which add the block's input back after attention and after
 74% of the parameters are in the 8 blocks and 25% in the token embedding. The output layer reuses the token
 embedding (weight tying), which saves 8.4M parameters. Stored as 32-bit floats, `model.pt` is 138 MB.
 
+## Next: 125M model for software engineering
+
+The same code (`model.py`), scaled up and trained on code, documentation, GitHub issues and commits, Stack Overflow
+and educational web pages. Training is about to start.
+
+<p align="center">
+  <img src="images/architecture_125m.png" alt="125M architecture: 32k BPE tokenizer, token and position embeddings, 14 Transformer blocks with 12 attention heads and a 3,072 feed-forward layer, final LayerNorm, output layer and softmax" width="640">
+</p>
+
+| Setting | 34M | 125M |
+|---|---|---|
+| tokenizer | 16,384 tokens | 32,768 tokens |
+| context length | 512 tokens | 1,024 tokens |
+| numbers per token (d_model) | 512 | 768 |
+| attention heads | 8 × 64 | 12 × 64 |
+| FFN hidden size | 2,048 | 3,072 |
+| blocks | 8 | 14 |
+| parameters | 33,870,848 | 125,173,760 |
+| training tokens | 492M | 4.9B (planned) |
+
 ## Data
 
 | Source | Characters | Documents |
