@@ -42,3 +42,6 @@ step 1735  break for 15 minutes
 step 1800  train 3.8205  lr 0.000540  tokens 0.059B  5.17 h
 step 1844  break for 15 minutes
 step 1900  train 3.7177  lr 0.000570  tokens 0.062B  5.65 h
+step 1953  break for 15 minutes
+step 2000  train 3.6468  lr 0.000600  tokens 0.066B  6.13 h
+step 2000  val 3.6684 (python 3.013  code 2.809  notebooks 3.394  markdown 4.209  issues 3.848  commits 3.196  stackoverflow 3.743  web 5.135)
