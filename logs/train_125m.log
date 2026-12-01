@@ -72,3 +72,5 @@ resuming from step 2804
 parameters: 125,173,760
 tokens: 5,545,125,030 train, device: mps
 step 2900  train 3.1997  lr 0.000600  tokens 0.095B  0.22 h
+step 2912  break for 15 minutes
+step 3000  train 3.1960  lr 0.000600  tokens 0.098B  0.70 h
