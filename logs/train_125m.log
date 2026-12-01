@@ -56,3 +56,9 @@ step 2266  break for 15 minutes
 step 2300  train 3.4421  lr 0.000600  tokens 0.075B  1.08 h
 step 2373  break for 15 minutes
 step 2400  train 3.3791  lr 0.000600  tokens 0.079B  1.57 h
+step 2481  break for 15 minutes
+step 2500  train 3.3472  lr 0.000600  tokens 0.082B  2.05 h
+resuming from step 2481
+parameters: 125,173,760
+tokens: 5,545,125,030 train, device: mps
+step 2500  train 3.3330  lr 0.000600  tokens 0.082B  0.04 h
