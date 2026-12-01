@@ -67,3 +67,4 @@ step 2600  train 3.2489  lr 0.000600  tokens 0.085B  0.53 h
 step 2697  break for 15 minutes
 step 2700  train 3.2801  lr 0.000600  tokens 0.088B  1.01 h
 step 2800  train 3.2427  lr 0.000600  tokens 0.092B  1.25 h
+step 2804  stopped
