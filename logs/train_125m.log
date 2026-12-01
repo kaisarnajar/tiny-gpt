@@ -90,3 +90,7 @@ step 3675  break for 15 minutes
 step 3700  train 2.9906  lr 0.000600  tokens 0.121B  4.08 h
 step 3784  break for 15 minutes
 step 3800  train 2.9939  lr 0.000600  tokens 0.125B  4.56 h
+step 3893  break for 15 minutes
+step 3900  train 2.9872  lr 0.000600  tokens 0.128B  5.04 h
+step 4000  train 2.9447  lr 0.000600  tokens 0.131B  5.27 h
+step 4000  val 3.0152 (python 2.324  code 2.162  notebooks 2.708  markdown 3.476  issues 3.280  commits 2.579  stackoverflow 3.124  web 4.469)
