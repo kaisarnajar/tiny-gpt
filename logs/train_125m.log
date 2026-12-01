@@ -84,3 +84,5 @@ step 3348  break for 15 minutes
 step 3400  train 3.0594  lr 0.000600  tokens 0.111B  2.63 h
 step 3457  break for 15 minutes
 step 3500  train 3.0830  lr 0.000600  tokens 0.115B  3.11 h
+step 3566  break for 15 minutes
+step 3600  train 3.0463  lr 0.000600  tokens 0.118B  3.60 h
