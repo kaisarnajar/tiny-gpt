@@ -24,9 +24,9 @@ WEIGHT_DECAY = 0.1
 LOG_EVERY = 100
 EVAL_EVERY = 2000
 REST = 0.5
-SAVE_MINUTES = 30
-WORK_MINUTES = 60
-BREAK_MINUTES = 20
+SAVE_MINUTES = 15
+WORK_MINUTES = 15
+BREAK_MINUTES = 15
 MODEL = "model_125m.pt"
 CHECKPOINT = "checkpoint_125m.pt"
 LOG = "logs/train_125m.log"
@@ -156,10 +156,12 @@ def train():
                 os.remove(STOP)
                 print(f"step {step}  stopped", flush=True)
                 return
-            if time.time() - work_start >= WORK_MINUTES * 60:
-                print(f"step {step}  break for {BREAK_MINUTES} minutes", flush=True)
-                time.sleep(BREAK_MINUTES * 60)
-                work_start = last_save = time.time()
+
+        if time.time() - work_start >= WORK_MINUTES * 60:
+            print(f"step {step}  break for {BREAK_MINUTES} minutes", flush=True)
+            time.sleep(BREAK_MINUTES * 60)
+            work_start = time.time()
+            last_save += BREAK_MINUTES * 60
 
 
 def load_model(path="model.pt"):
