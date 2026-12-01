@@ -54,3 +54,5 @@ step 2158  break for 15 minutes
 step 2200  train 3.4829  lr 0.000600  tokens 0.072B  0.60 h
 step 2266  break for 15 minutes
 step 2300  train 3.4421  lr 0.000600  tokens 0.075B  1.08 h
+step 2373  break for 15 minutes
+step 2400  train 3.3791  lr 0.000600  tokens 0.079B  1.57 h
