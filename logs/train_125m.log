@@ -50,3 +50,5 @@ resuming from step 2051
 parameters: 125,173,760
 tokens: 5,545,125,030 train, device: mps
 step 2100  train 3.5796  lr 0.000600  tokens 0.069B  0.11 h
+step 2158  break for 15 minutes
+step 2200  train 3.4829  lr 0.000600  tokens 0.072B  0.60 h
