@@ -129,3 +129,5 @@ step 5633  break for 15 minutes
 step 5700  train 2.7422  lr 0.000599  tokens 0.187B  13.24 h
 step 5741  break for 15 minutes
 step 5800  train 2.7357  lr 0.000599  tokens 0.190B  13.72 h
+step 5849  break for 15 minutes
+step 5900  train 2.7388  lr 0.000599  tokens 0.193B  14.21 h
