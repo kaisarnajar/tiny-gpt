@@ -98,3 +98,5 @@ step 4000  break for 15 minutes
 step 4100  train 2.9716  lr 0.000600  tokens 0.134B  5.78 h
 step 4109  break for 15 minutes
 step 4200  train 2.8962  lr 0.000600  tokens 0.138B  6.26 h
+step 4218  break for 15 minutes
+step 4300  train 2.9182  lr 0.000600  tokens 0.141B  6.74 h
