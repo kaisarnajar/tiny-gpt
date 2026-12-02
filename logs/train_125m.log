@@ -114,3 +114,5 @@ step 4872  break for 15 minutes
 step 4900  train 2.8413  lr 0.000599  tokens 0.161B  9.63 h
 step 4980  break for 15 minutes
 step 5000  train 2.8406  lr 0.000599  tokens 0.164B  10.12 h
+step 5089  break for 15 minutes
+step 5100  train 2.8375  lr 0.000599  tokens 0.167B  10.60 h
