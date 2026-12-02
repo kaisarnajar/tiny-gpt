@@ -138,3 +138,8 @@ step 6055  break for 15 minutes
 step 6100  train 2.7448  lr 0.000599  tokens 0.200B  15.20 h
 step 6163  break for 15 minutes
 step 6200  train 2.7248  lr 0.000599  tokens 0.203B  15.68 h
+step 6271  break for 15 minutes
+resuming from step 6271
+parameters: 125,173,760
+tokens: 5,545,125,030 train, device: mps
+step 6300  train 2.7514  lr 0.000599  tokens 0.206B  0.07 h
