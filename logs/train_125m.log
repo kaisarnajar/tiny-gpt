@@ -136,3 +136,5 @@ step 6000  train 2.7255  lr 0.000599  tokens 0.197B  14.69 h
 step 6000  val 2.8107 (python 2.133  code 1.972  notebooks 2.513  markdown 3.230  issues 3.099  commits 2.392  stackoverflow 2.926  web 4.222)
 step 6055  break for 15 minutes
 step 6100  train 2.7448  lr 0.000599  tokens 0.200B  15.20 h
+step 6163  break for 15 minutes
+step 6200  train 2.7248  lr 0.000599  tokens 0.203B  15.68 h
