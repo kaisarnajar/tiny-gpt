@@ -30,6 +30,7 @@ BREAK_MINUTES = 15
 MODEL = "model_125m.pt"
 CHECKPOINT = "checkpoint_125m.pt"
 LOG = "logs/train_125m.log"
+REPORT = "logs/train_125m.md"
 STOP = "stop"
 VAL = {
     "python": ["python"],
@@ -83,9 +84,14 @@ def val_losses(model, val, loss_fn, batches=20):
     return losses
 
 
+def log(text):
+    print(f"{time.strftime('%Y-%m-%d %H:%M')}  {text}", flush=True)
+
+
 def push(message):
-    subprocess.run(["git", "add", LOG], capture_output=True)
-    subprocess.run(["git", "commit", "-m", message, "--", LOG], capture_output=True)
+    subprocess.run(["python3", "progress.py"], capture_output=True)
+    subprocess.run(["git", "add", LOG, REPORT], capture_output=True)
+    subprocess.run(["git", "commit", "-m", message, "--", LOG, REPORT], capture_output=True)
     subprocess.run(["git", "push"], capture_output=True)
 
 
@@ -106,9 +112,9 @@ def train():
         optimizer.load_state_dict(checkpoint["optimizer"])
         torch.set_rng_state(checkpoint["rng"].cpu())
         first_step, best, val_loss = checkpoint["step"] + 1, checkpoint["best"], checkpoint["val"]
-        print(f"resuming from step {checkpoint['step']}", flush=True)
-    print(f"parameters: {sum(p.numel() for p in model.parameters()):,}", flush=True)
-    print(f"tokens: {len(train_data):,} train, device: {DEVICE}", flush=True)
+        log(f"resuming from step {checkpoint['step']}")
+    log(f"parameters: {sum(p.numel() for p in model.parameters()):,}")
+    log(f"tokens: {len(train_data):,} train, device: {DEVICE}")
 
     def save(step):
         torch.save({"model": model.state_dict(), "optimizer": optimizer.state_dict(), "rng": torch.get_rng_state(),
@@ -134,8 +140,8 @@ def train():
 
         if step % LOG_EVERY == 0:
             hours = (time.time() - start) / 3600
-            print(f"step {step}  train {sum(losses) / len(losses):.4f}  lr {learning_rate(step):.6f}  "
-                  f"tokens {seen / 1e9:.3f}B  {hours:.2f} h", flush=True)
+            log(f"step {step}  train {sum(losses) / len(losses):.4f}  lr {learning_rate(step):.6f}  "
+                f"tokens {seen / 1e9:.3f}B  {hours:.2f} h")
             losses = []
 
         if step % EVAL_EVERY == 0:
@@ -145,20 +151,21 @@ def train():
                 best = mean
                 torch.save(model.state_dict(), MODEL)
             per_group = "  ".join(f"{name} {v:.3f}" for name, v in val_loss.items())
-            print(f"step {step}  val {mean:.4f} ({per_group})", flush=True)
+            log(f"step {step}  val {mean:.4f} ({per_group})")
 
         if time.time() - last_save >= SAVE_MINUTES * 60 or step == STEPS:
             save(step)
+            log(f"step {step}  checkpoint")
             val_text = f", val loss {sum(val_loss.values()) / len(val_loss):.2f}" if val_loss else ""
             push(f"Train 125M: step {step:,}, {seen / 1e9:.2f}B tokens{val_text}")
             last_save = time.time()
             if os.path.exists(STOP):
                 os.remove(STOP)
-                print(f"step {step}  stopped", flush=True)
+                log(f"step {step}  stopped")
                 return
 
         if time.time() - work_start >= WORK_MINUTES * 60:
-            print(f"step {step}  break for {BREAK_MINUTES} minutes", flush=True)
+            log(f"step {step}  break for {BREAK_MINUTES} minutes")
             time.sleep(BREAK_MINUTES * 60)
             work_start = time.time()
             last_save += BREAK_MINUTES * 60
