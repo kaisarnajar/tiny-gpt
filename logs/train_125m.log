@@ -108,3 +108,5 @@ step 4545  break for 15 minutes
 step 4600  train 2.8405  lr 0.000600  tokens 0.151B  8.19 h
 step 4654  break for 15 minutes
 step 4700  train 2.8616  lr 0.000600  tokens 0.154B  8.67 h
+step 4763  break for 15 minutes
+step 4800  train 2.8671  lr 0.000600  tokens 0.157B  9.15 h
