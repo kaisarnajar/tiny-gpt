@@ -145,3 +145,4 @@ tokens: 5,545,125,030 train, device: mps
 step 6300  train 2.7514  lr 0.000599  tokens 0.206B  0.07 h
 step 6380  break for 15 minutes
 step 6400  train 2.6842  lr 0.000599  tokens 0.210B  0.55 h
+step 6489  stopped
