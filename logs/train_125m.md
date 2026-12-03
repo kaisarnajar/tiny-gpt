@@ -1,12 +1,12 @@
 # 125M training progress
 
-Updated 2026-12-03 05:20. Times starting with ~ are reconstructed from the hours column of the log and the git time of each checkpoint push; the others are exact.
+Updated 2026-12-03 05:50. Times starting with ~ are reconstructed from the hours column of the log and the git time of each checkpoint push; the others are exact.
 
 | | |
 |---|---|
-| Last checkpoint | step 7,905 / 150,000 (5.3%) |
+| Last checkpoint | step 8,004 / 150,000 (5.3%) |
 | Tokens | 0.26B / 4.92B |
-| Best val loss | 2.8107 at step 6,000 |
+| Best val loss | 2.6910 at step 8,000 |
 
 ## Validation
 
@@ -15,6 +15,7 @@ Updated 2026-12-03 05:20. Times starting with ~ are reconstructed from the hours
 | 2,000 | ~2026-12-01 07:16 | **3.6684** | 3.013 | 2.809 | 3.394 | 4.209 | 3.848 | 3.196 | 3.743 | 5.135 |
 | 4,000 | ~2026-12-02 04:03 | **3.0152** | 2.324 | 2.162 | 2.708 | 3.476 | 3.280 | 2.579 | 3.124 | 4.469 |
 | 6,000 | ~2026-12-02 13:28 | **2.8107** | 2.133 | 1.972 | 2.513 | 3.230 | 3.099 | 2.392 | 2.926 | 4.222 |
+| 8,000 | 2026-12-03 05:49 | **2.6910** | 2.021 | 1.857 | 2.389 | 3.113 | 2.981 | 2.276 | 2.810 | 4.080 |
 
 ## Sessions
 
@@ -29,7 +30,7 @@ Updated 2026-12-03 05:20. Times starting with ~ are reconstructed from the hours
 | 7 | ~2026-12-01 22:46 | 2026-12-02 14:37 | 2,804 | 6,271 | interrupted |
 | 8 | ~2026-12-02 20:08 | 2026-12-02 20:54 | 6,271 | 6,489 | stopped |
 | 9 | ~2026-12-02 23:06 | 2026-12-02 23:21 | 6,489 | 6,597 | interrupted |
-| 10 | 2026-12-02 23:34 | 2026-12-03 05:20 | 6,597 | 7,905 | running |
+| 10 | 2026-12-02 23:34 | 2026-12-03 05:50 | 6,597 | 8,004 | running |
 
 ## Training loss (every 100 steps)
 
@@ -116,6 +117,7 @@ Updated 2026-12-03 05:20. Times starting with ~ are reconstructed from the hours
 | 7,700 | 2026-12-03 04:36 | 2.6124 | 0.000598 | 0.252B | 10 |
 | 7,800 | 2026-12-03 05:05 | 2.6341 | 0.000598 | 0.256B | 10 |
 | 7,900 | 2026-12-03 05:19 | 2.6275 | 0.000598 | 0.259B | 10 |
+| 8,000 | 2026-12-03 05:48 | 2.6184 | 0.000598 | 0.262B | 10 |
 
 ## Checkpoints
 
@@ -191,3 +193,4 @@ Updated 2026-12-03 05:20. Times starting with ~ are reconstructed from the hours
 | 7,687 | 2026-12-03 04:20 | 0.252B |
 | 7,796 | 2026-12-03 04:50 | 0.255B |
 | 7,905 | 2026-12-03 05:20 | 0.259B |
+| 8,004 | 2026-12-03 05:50 | 0.262B |
