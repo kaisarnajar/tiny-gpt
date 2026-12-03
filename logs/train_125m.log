@@ -195,3 +195,4 @@ step 6597  break for 15 minutes
 2026-12-03 05:48  step 8000  train 2.6184  lr 0.000598  tokens 0.262B  6.24 h
 2026-12-03 05:49  step 8000  val 2.6910 (python 2.021  code 1.857  notebooks 2.389  markdown 3.113  issues 2.981  commits 2.276  stackoverflow 2.810  web 4.080)
 2026-12-03 05:50  step 8004  checkpoint
+2026-12-03 05:50  step 8004  stopped
