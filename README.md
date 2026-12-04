@@ -3,22 +3,25 @@
 A small GPT language model written from scratch in PyTorch. It is pre-trained on a mix of children's stories,
 educational web pages and Python code, then instruction-tuned to answer questions in a small chat page:
 
-![The chat page answering “What is the capital of France?” and writing a reverse_string function](images/chat_answers.jpg)
+![The chat page answering “What is the capital of France?” and writing a reverse_string function](images/chat_answers.png)
 
 Simple questions often get good answers. With only 34M parameters, many facts are wrong and only very simple code
 works: see [Evaluation](#evaluation).
 
 ## Model
 
-The text flows from top to bottom. T is the number of tokens in the input (at most 512). On the left is the shape
-of the data after each part, on the right its learned parameters.
+The diagram shows the 125M model now in training (see [Next](#next-125m-model-for-software-engineering));
+the 34M model has the same parts with smaller sizes. The text flows left to right, one row after another. Under each
+part are its learned parameters (purple) and the shape of the data (gray); T is the number of tokens.
 
 <p align="center">
-  <img src="images/architecture.png" alt="Architecture: tokenizer, token and position embeddings, 8 Transformer blocks with LayerNorm, masked multi-head attention, feed-forward network and residual connections, final LayerNorm, output layer and softmax" width="640">
+  <img src="images/architecture_125m.png" alt="125M architecture: 32k BPE tokenizer, token and position embeddings, 14 Transformer blocks with LayerNorm, 12-head masked attention, a 3,072 feed-forward network and residual connections, final LayerNorm, output layer and softmax">
 </p>
 
-Each block computes `x = x + attention(ln1(x))` and then `x = x + ffn(ln2(x))`: the arrows on the left are these
+Each block computes `x = x + attention(ln1(x))` and then `x = x + ffn(ln2(x))`: the lines above the boxes are these
 residual connections, which add the block's input back after attention and after the feed-forward network.
+
+The 34M model:
 
 | Setting | Value |
 |---|---|
@@ -52,11 +55,7 @@ embedding (weight tying), which saves 8.4M parameters. Stored as 32-bit floats, 
 ## Next: 125M model for software engineering
 
 The same code (`model.py`), scaled up and trained on code, documentation, GitHub issues and commits, Stack Overflow
-and educational web pages. Training is about to start.
-
-<p align="center">
-  <img src="images/architecture_125m.png" alt="125M architecture: 32k BPE tokenizer, token and position embeddings, 14 Transformer blocks with 12 attention heads and a 3,072 feed-forward layer, final LayerNorm, output layer and softmax" width="640">
-</p>
+and educational web pages. Training is in progress: see [logs/train_125m.md](logs/train_125m.md).
 
 | Setting | 34M | 125M |
 |---|---|---|
@@ -276,4 +275,4 @@ python server.py
 
 Then open http://localhost:8000.
 
-![The chat page with example questions and sliders for temperature, top-k and top-p](images/chat_start.jpg)
+![The chat page with example questions and sliders for temperature, top-k and top-p](images/chat_start.png)
