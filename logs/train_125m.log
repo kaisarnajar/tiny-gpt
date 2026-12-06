@@ -448,3 +448,8 @@ step 6597  break for 15 minutes
 2026-12-06 08:56  step 16100  train 2.3864  lr 0.000588  tokens 0.528B  9.63 h
 2026-12-06 09:06  step 16177  checkpoint
 2026-12-06 09:06  step 16177  stopped
+2026-12-06 23:02  resuming from step 16177
+2026-12-06 23:02  parameters: 125,173,760
+2026-12-06 23:02  tokens: 5,545,125,030 train, device: mps
+2026-12-06 23:06  step 16200  train 2.4144  lr 0.000588  tokens 0.531B  0.05 h
+2026-12-06 23:18  step 16286  checkpoint
