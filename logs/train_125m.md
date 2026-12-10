@@ -1,12 +1,12 @@
 # 125M training progress
 
-Updated 2026-12-10 09:37. Times starting with ~ are reconstructed from the hours column of the log and the git time of each checkpoint push; the others are exact.
+Updated 2026-12-10 10:07. Times starting with ~ are reconstructed from the hours column of the log and the git time of each checkpoint push; the others are exact.
 
 | | |
 |---|---|
-| Last checkpoint | step 27,930 / 150,000 (18.6%) |
+| Last checkpoint | step 28,027 / 150,000 (18.7%) |
 | Tokens | 0.92B / 4.92B |
-| Best val loss | 2.3903 at step 26,000 |
+| Best val loss | 2.3701 at step 28,000 |
 
 ## Validation
 
@@ -25,6 +25,7 @@ Updated 2026-12-10 09:37. Times starting with ~ are reconstructed from the hours
 | 22,000 | 2026-12-08 10:31 | **2.4114** | 1.774 | 1.611 | 2.119 | 2.772 | 2.724 | 2.023 | 2.534 | 3.735 |
 | 24,000 | 2026-12-09 06:24 | **2.3999** | 1.763 | 1.604 | 2.109 | 2.766 | 2.708 | 2.015 | 2.520 | 3.715 |
 | 26,000 | 2026-12-09 15:35 | **2.3903** | 1.769 | 1.595 | 2.096 | 2.745 | 2.706 | 2.000 | 2.510 | 3.702 |
+| 28,000 | 2026-12-10 10:04 | **2.3701** | 1.739 | 1.580 | 2.076 | 2.717 | 2.688 | 1.986 | 2.493 | 3.681 |
 
 ## Sessions
 
@@ -54,7 +55,7 @@ Updated 2026-12-10 09:37. Times starting with ~ are reconstructed from the hours
 | 22 | 2026-12-08 23:23 | 2026-12-09 15:35 | 22,457 | 26,000 | interrupted |
 | 23 | 2026-12-09 20:17 | 2026-12-09 20:48 | 26,000 | 26,217 | stopped |
 | 24 | 2026-12-09 23:07 | 2026-12-10 06:21 | 26,217 | 27,822 | stopped |
-| 25 | 2026-12-10 09:33 | 2026-12-10 09:37 | 27,822 | 27,930 | running |
+| 25 | 2026-12-10 09:33 | 2026-12-10 10:07 | 27,822 | 28,027 | running |
 
 ## Training loss (every 100 steps)
 
@@ -341,6 +342,7 @@ Updated 2026-12-10 09:37. Times starting with ~ are reconstructed from the hours
 | 27,700 | 2026-12-10 05:49 | 2.2931 | 0.000561 | 0.908B | 24 |
 | 27,800 | 2026-12-10 06:18 | 2.2844 | 0.000561 | 0.911B | 24 |
 | 27,900 | 2026-12-10 09:33 | 2.3013 | 0.000560 | 0.914B | 25 |
+| 28,000 | 2026-12-10 10:02 | 2.2650 | 0.000560 | 0.918B | 25 |
 
 ## Checkpoints
 
@@ -602,3 +604,4 @@ Updated 2026-12-10 09:37. Times starting with ~ are reconstructed from the hours
 | 27,715 | 2026-12-10 05:51 | 0.908B |
 | 27,822 | 2026-12-10 06:21 | 0.912B |
 | 27,930 | 2026-12-10 09:37 | 0.915B |
+| 28,027 | 2026-12-10 10:07 | 0.918B |
