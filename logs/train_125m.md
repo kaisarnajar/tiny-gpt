@@ -1,11 +1,11 @@
 # 125M training progress
 
-Updated 2026-12-10 05:21. Times starting with ~ are reconstructed from the hours column of the log and the git time of each checkpoint push; the others are exact.
+Updated 2026-12-10 05:51. Times starting with ~ are reconstructed from the hours column of the log and the git time of each checkpoint push; the others are exact.
 
 | | |
 |---|---|
-| Last checkpoint | step 27,608 / 150,000 (18.4%) |
-| Tokens | 0.90B / 4.92B |
+| Last checkpoint | step 27,715 / 150,000 (18.5%) |
+| Tokens | 0.91B / 4.92B |
 | Best val loss | 2.3903 at step 26,000 |
 
 ## Validation
@@ -53,7 +53,7 @@ Updated 2026-12-10 05:21. Times starting with ~ are reconstructed from the hours
 | 21 | 2026-12-08 19:43 | 2026-12-08 21:18 | 22,022 | 22,457 | stopped |
 | 22 | 2026-12-08 23:23 | 2026-12-09 15:35 | 22,457 | 26,000 | interrupted |
 | 23 | 2026-12-09 20:17 | 2026-12-09 20:48 | 26,000 | 26,217 | stopped |
-| 24 | 2026-12-09 23:07 | 2026-12-10 05:21 | 26,217 | 27,608 | running |
+| 24 | 2026-12-09 23:07 | 2026-12-10 05:51 | 26,217 | 27,715 | running |
 
 ## Training loss (every 100 steps)
 
@@ -337,6 +337,7 @@ Updated 2026-12-10 05:21. Times starting with ~ are reconstructed from the hours
 | 27,400 | 2026-12-10 04:36 | 2.2866 | 0.000562 | 0.898B | 24 |
 | 27,500 | 2026-12-10 04:50 | 2.2911 | 0.000561 | 0.901B | 24 |
 | 27,600 | 2026-12-10 05:19 | 2.2634 | 0.000561 | 0.904B | 24 |
+| 27,700 | 2026-12-10 05:49 | 2.2931 | 0.000561 | 0.908B | 24 |
 
 ## Checkpoints
 
@@ -595,3 +596,4 @@ Updated 2026-12-10 05:21. Times starting with ~ are reconstructed from the hours
 | 27,394 | 2026-12-10 04:20 | 0.898B |
 | 27,501 | 2026-12-10 04:51 | 0.901B |
 | 27,608 | 2026-12-10 05:21 | 0.905B |
+| 27,715 | 2026-12-10 05:51 | 0.908B |
