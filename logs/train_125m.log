@@ -1118,3 +1118,8 @@ step 6597  break for 15 minutes
 2026-12-12 13:41  step 37488  checkpoint
 2026-12-12 13:41  step 37488  break for 15 minutes
 2026-12-12 13:51  step 37488  stopped
+2026-12-12 17:55  resuming from step 37488
+2026-12-12 17:55  parameters: 125,173,760
+2026-12-12 17:55  tokens: 5,545,125,030 train, device: mps
+2026-12-12 17:57  step 37500  train 2.3270  lr 0.000527  tokens 1.229B  0.03 h
+2026-12-12 18:10  step 37597  checkpoint
