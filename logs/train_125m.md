@@ -1,6 +1,6 @@
 # 125M training progress
 
-Updated 2026-12-13 21:15. Times starting with ~ are reconstructed from the hours column of the log and the git time of each checkpoint push; the others are exact.
+Updated 2026-12-13 21:24. Times starting with ~ are reconstructed from the hours column of the log and the git time of each checkpoint push; the others are exact.
 
 | | |
 |---|---|
@@ -69,7 +69,7 @@ Updated 2026-12-13 21:15. Times starting with ~ are reconstructed from the hours
 | 29 | 2026-12-12 08:26 | 2026-12-12 10:04 | 36,845 | 37,272 | stopped |
 | 30 | 2026-12-12 12:59 | 2026-12-12 13:41 | 37,272 | 37,488 | stopped |
 | 31 | 2026-12-12 17:57 | 2026-12-13 10:13 | 37,488 | 41,075 | stopped |
-| 32 | 2026-12-13 13:31 | 2026-12-13 21:15 | 41,075 | 42,802 | running |
+| 32 | 2026-12-13 13:31 | 2026-12-13 21:15 | 41,075 | 42,802 | stopped |
 
 ## Training loss (every 100 steps)
 
