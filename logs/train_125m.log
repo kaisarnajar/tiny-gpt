@@ -1196,3 +1196,7 @@ step 6597  break for 15 minutes
 2026-12-13 05:28  step 40000  train 2.2092  lr 0.000517  tokens 1.311B  11.55 h
 2026-12-13 05:29  step 40000  val 2.3140 (python 1.690  code 1.528  notebooks 2.022  markdown 2.648  issues 2.637  commits 1.942  stackoverflow 2.442  web 3.603)
 2026-12-13 05:42  step 40094  checkpoint
+2026-12-13 05:42  step 40094  break for 15 minutes
+2026-12-13 05:58  step 40100  train 2.2140  lr 0.000516  tokens 1.314B  12.06 h
+2026-12-13 06:12  step 40200  train 2.2425  lr 0.000516  tokens 1.317B  12.29 h
+2026-12-13 06:13  step 40203  checkpoint
