@@ -1401,3 +1401,6 @@ step 6597  break for 15 minutes
 2026-12-15 01:44  step 46270  break for 15 minutes
 2026-12-15 02:03  step 46300  train 2.1894  lr 0.000489  tokens 1.517B  4.09 h
 2026-12-15 02:14  step 46378  checkpoint
+2026-12-15 02:14  step 46378  break for 15 minutes
+2026-12-15 02:32  step 46400  train 2.2120  lr 0.000489  tokens 1.520B  4.57 h
+2026-12-15 02:44  step 46486  checkpoint
