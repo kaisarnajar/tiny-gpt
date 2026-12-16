@@ -1,6 +1,6 @@
 # 125M training progress
 
-Updated 2026-12-16 07:44. Times starting with ~ are reconstructed from the hours column of the log and the git time of each checkpoint push; the others are exact.
+Updated 2026-12-16 08:35. Times starting with ~ are reconstructed from the hours column of the log and the git time of each checkpoint push; the others are exact.
 
 | | |
 |---|---|
