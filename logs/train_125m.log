@@ -1861,3 +1861,8 @@ step 6597  break for 15 minutes
 2026-12-19 11:07  step 61183  checkpoint
 2026-12-19 11:07  step 61183  break for 15 minutes
 2026-12-19 11:16  step 61183  stopped
+2026-12-20 00:30  resuming from step 61183
+2026-12-20 00:30  parameters: 125,173,760
+2026-12-20 00:30  tokens: 5,545,125,030 train, device: mps
+2026-12-20 00:33  step 61200  train 2.1529  lr 0.000413  tokens 2.005B  0.04 h
+2026-12-20 00:45  step 61287  checkpoint
