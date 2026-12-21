@@ -2022,3 +2022,6 @@ step 6597  break for 15 minutes
 2026-12-22 01:19  step 66000  train 2.1808  lr 0.000387  tokens 2.163B  2.24 h
 2026-12-22 01:20  step 66000  val 2.2276 (python 1.616  code 1.460  notebooks 1.942  markdown 2.547  issues 2.553  commits 1.855  stackoverflow 2.355  web 3.493)
 2026-12-22 01:20  step 66000  checkpoint
+2026-12-22 01:20  step 66000  break for 15 minutes
+2026-12-22 01:49  step 66100  train 2.1387  lr 0.000386  tokens 2.166B  2.75 h
+2026-12-22 01:50  step 66107  checkpoint
