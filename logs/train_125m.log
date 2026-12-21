@@ -2002,3 +2002,4 @@ step 6597  break for 15 minutes
 2026-12-21 20:19  step 65361  break for 15 minutes
 2026-12-21 20:39  step 65400  train 2.1455  lr 0.000390  tokens 2.143B  0.59 h
 2026-12-21 20:49  step 65470  checkpoint
+2026-12-21 20:49  step 65470  stopped
