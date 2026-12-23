@@ -2198,3 +2198,6 @@ step 6597  break for 15 minutes
 2026-12-23 09:47  tokens: 5,545,125,030 train, device: mps
 2026-12-23 09:58  step 71700  train 2.1323  lr 0.000355  tokens 2.349B  0.19 h
 2026-12-23 10:02  step 71728  checkpoint
+2026-12-23 10:02  step 71728  break for 15 minutes
+2026-12-23 10:27  step 71800  train 2.1186  lr 0.000354  tokens 2.353B  0.67 h
+2026-12-23 10:32  step 71836  checkpoint
