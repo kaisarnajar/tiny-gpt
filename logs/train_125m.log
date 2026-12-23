@@ -2269,3 +2269,8 @@ step 6597  break for 15 minutes
 2026-12-23 21:05  step 74084  checkpoint
 2026-12-23 21:05  step 74084  break for 15 minutes
 2026-12-23 21:20  step 74084  stopped
+2026-12-23 22:23  resuming from step 74084
+2026-12-23 22:23  parameters: 125,173,760
+2026-12-23 22:23  tokens: 5,545,125,030 train, device: mps
+2026-12-23 22:26  step 74100  train 2.1269  lr 0.000341  tokens 2.428B  0.04 h
+2026-12-23 22:38  step 74191  checkpoint
