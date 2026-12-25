@@ -2483,3 +2483,8 @@ step 6597  break for 15 minutes
 2026-12-25 09:36  step 81134  checkpoint
 2026-12-25 09:36  step 81134  break for 15 minutes
 2026-12-25 09:38  step 81134  stopped
+2026-12-26 01:02  resuming from step 81134
+2026-12-26 01:02  parameters: 125,173,760
+2026-12-26 01:02  tokens: 5,545,125,030 train, device: mps
+2026-12-26 01:12  step 81200  train 2.1030  lr 0.000300  tokens 2.661B  0.16 h
+2026-12-26 01:17  step 81241  checkpoint
