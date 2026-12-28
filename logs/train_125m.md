@@ -1,12 +1,12 @@
 # 125M training progress
 
-Updated 2026-12-28 10:34. Times starting with ~ are reconstructed from the hours column of the log and the git time of each checkpoint push; the others are exact.
+Updated 2026-12-28 20:19. Times starting with ~ are reconstructed from the hours column of the log and the git time of each checkpoint push; the others are exact.
 
 | | |
 |---|---|
-| Last checkpoint | step 87,993 / 150,000 (58.7%) |
-| Tokens | 2.88B / 4.92B |
-| Best val loss | 2.1682 at step 86,000 |
+| Last checkpoint | step 88,090 / 150,000 (58.7%) |
+| Tokens | 2.89B / 4.92B |
+| Best val loss | 2.1603 at step 88,000 |
 
 ## Validation
 
@@ -55,6 +55,7 @@ Updated 2026-12-28 10:34. Times starting with ~ are reconstructed from the hours
 | 82,000 | 2026-12-26 05:06 | **2.1778** | 1.576 | 1.417 | 1.892 | 2.487 | 2.509 | 1.809 | 2.308 | 3.425 |
 | 84,000 | 2026-12-27 04:10 | **2.1716** | 1.570 | 1.412 | 1.889 | 2.482 | 2.498 | 1.804 | 2.300 | 3.417 |
 | 86,000 | 2026-12-28 01:21 | **2.1682** | 1.568 | 1.407 | 1.883 | 2.478 | 2.500 | 1.803 | 2.295 | 3.411 |
+| 88,000 | 2026-12-28 20:07 | **2.1603** | 1.561 | 1.403 | 1.876 | 2.466 | 2.489 | 1.797 | 2.289 | 3.402 |
 
 ## Sessions
 
@@ -120,6 +121,7 @@ Updated 2026-12-28 10:34. Times starting with ~ are reconstructed from the hours
 | 58 | 2026-12-26 23:04 | 2026-12-27 10:43 | 82,835 | 85,415 | stopped |
 | 59 | 2026-12-27 20:04 | 2026-12-27 21:07 | 85,415 | 85,739 | stopped |
 | 60 | 2026-12-28 00:21 | 2026-12-28 10:31 | 85,739 | 87,993 | stopped |
+| 61 | 2026-12-28 20:05 | 2026-12-28 20:19 | 87,993 | 88,090 | running |
 
 ## Training loss (every 100 steps)
 
@@ -1006,6 +1008,7 @@ Updated 2026-12-28 10:34. Times starting with ~ are reconstructed from the hours
 | 87,700 | 2026-12-28 09:20 | 2.0463 | 0.000264 | 2.874B | 60 |
 | 87,800 | 2026-12-28 09:49 | 2.0879 | 0.000263 | 2.877B | 60 |
 | 87,900 | 2026-12-28 10:18 | 2.1002 | 0.000263 | 2.880B | 60 |
+| 88,000 | 2026-12-28 20:05 | 2.0983 | 0.000262 | 2.884B | 61 |
 
 ## Checkpoints
 
@@ -1826,3 +1829,4 @@ Updated 2026-12-28 10:34. Times starting with ~ are reconstructed from the hours
 | 87,780 | 2026-12-28 09:31 | 2.876B |
 | 87,887 | 2026-12-28 10:01 | 2.880B |
 | 87,993 | 2026-12-28 10:31 | 2.883B |
+| 88,090 | 2026-12-28 20:19 | 2.887B |

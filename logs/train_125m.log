@@ -2696,3 +2696,9 @@ step 6597  break for 15 minutes
 2026-12-28 10:18  step 87900  train 2.1002  lr 0.000263  tokens 2.880B  10.09 h
 2026-12-28 10:31  step 87993  checkpoint
 2026-12-28 10:31  step 87993  stopped
+2026-12-28 20:04  resuming from step 87993
+2026-12-28 20:04  parameters: 125,173,760
+2026-12-28 20:04  tokens: 5,545,125,030 train, device: mps
+2026-12-28 20:05  step 88000  train 2.0983  lr 0.000262  tokens 2.884B  0.02 h
+2026-12-28 20:07  step 88000  val 2.1603 (python 1.561  code 1.403  notebooks 1.876  markdown 2.466  issues 2.489  commits 1.797  stackoverflow 2.289  web 3.402)
+2026-12-28 20:19  step 88090  checkpoint
