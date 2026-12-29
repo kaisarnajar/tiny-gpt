@@ -2839,3 +2839,8 @@ step 6597  break for 15 minutes
 2026-12-29 19:56  step 92512  checkpoint
 2026-12-29 19:56  step 92512  break for 15 minutes
 2026-12-29 19:58  step 92512  stopped
+2026-12-29 23:32  resuming from step 92512
+2026-12-29 23:32  parameters: 125,173,760
+2026-12-29 23:32  tokens: 5,545,125,030 train, device: mps
+2026-12-29 23:44  step 92600  train 2.0826  lr 0.000237  tokens 3.034B  0.21 h
+2026-12-29 23:47  step 92618  checkpoint
