@@ -2768,3 +2768,9 @@ step 6597  break for 15 minutes
 2026-12-29 08:34  step 90126  break for 15 minutes
 2026-12-29 09:00  step 90200  train 2.0657  lr 0.000250  tokens 2.956B  8.71 h
 2026-12-29 09:04  step 90233  checkpoint
+2026-12-29 09:04  step 90233  break for 15 minutes
+2026-12-29 09:40  resuming from step 90233
+2026-12-29 09:40  parameters: 125,173,760
+2026-12-29 09:40  tokens: 5,545,125,030 train, device: mps
+2026-12-29 09:49  step 90300  train 2.0456  lr 0.000249  tokens 2.959B  0.15 h
+2026-12-29 09:55  step 90342  checkpoint
