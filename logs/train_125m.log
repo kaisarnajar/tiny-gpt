@@ -3013,3 +3013,6 @@ step 6597  break for 15 minutes
 2026-12-31 02:40  step 98204  break for 15 minutes
 2026-12-31 03:08  step 98300  train 2.0058  lr 0.000207  tokens 3.221B  2.23 h
 2026-12-31 03:10  step 98313  checkpoint
+2026-12-31 03:10  step 98313  break for 15 minutes
+2026-12-31 03:37  step 98400  train 2.0475  lr 0.000206  tokens 3.224B  2.71 h
+2026-12-31 03:40  step 98422  checkpoint
