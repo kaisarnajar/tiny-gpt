@@ -3048,3 +3048,9 @@ step 6597  break for 15 minutes
 2026-12-31 09:42  step 99300  train 2.0356  lr 0.000202  tokens 3.254B  1.53 h
 2026-12-31 09:55  step 99399  checkpoint
 2026-12-31 09:55  step 99399  stopped
+2026-12-31 22:52  resuming from step 99399
+2026-12-31 22:52  parameters: 125,173,760
+2026-12-31 22:52  tokens: 5,545,125,030 train, device: mps
+2026-12-31 22:52  step 99400  train 2.2788  lr 0.000201  tokens 3.257B  0.00 h
+2026-12-31 23:06  step 99500  train 2.0251  lr 0.000201  tokens 3.260B  0.24 h
+2026-12-31 23:07  step 99507  checkpoint
