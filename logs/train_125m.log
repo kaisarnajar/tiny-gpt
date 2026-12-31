@@ -3076,3 +3076,6 @@ step 6597  break for 15 minutes
 2027-01-01 02:08  step 100143  break for 15 minutes
 2027-01-01 02:31  step 100200  train 2.0313  lr 0.000197  tokens 3.283B  3.65 h
 2027-01-01 02:38  step 100250  checkpoint
+2027-01-01 02:38  step 100250  break for 15 minutes
+2027-01-01 03:00  step 100300  train 2.0628  lr 0.000197  tokens 3.287B  4.14 h
+2027-01-01 03:08  step 100357  checkpoint
