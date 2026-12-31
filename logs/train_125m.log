@@ -3063,3 +3063,6 @@ step 6597  break for 15 minutes
 2027-01-01 00:08  step 99723  break for 15 minutes
 2027-01-01 00:34  step 99800  train 2.0402  lr 0.000199  tokens 3.270B  1.69 h
 2027-01-01 00:38  step 99831  checkpoint
+2027-01-01 00:38  step 99831  break for 15 minutes
+2027-01-01 01:03  step 99900  train 2.0205  lr 0.000199  tokens 3.274B  2.17 h
+2027-01-01 01:08  step 99939  checkpoint
