@@ -3129,3 +3129,6 @@ step 6597  break for 15 minutes
 2027-01-02 00:20  step 101753  break for 15 minutes
 2027-01-02 00:42  step 101800  train 2.0312  lr 0.000189  tokens 3.336B  2.62 h
 2027-01-02 00:50  step 101861  checkpoint
+2027-01-02 00:50  step 101861  break for 15 minutes
+2027-01-02 01:11  step 101900  train 2.0343  lr 0.000189  tokens 3.339B  3.11 h
+2027-01-02 01:21  step 101969  checkpoint
