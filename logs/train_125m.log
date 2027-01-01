@@ -3109,3 +3109,8 @@ step 6597  break for 15 minutes
 2027-01-01 08:38  step 101200  train 2.0461  lr 0.000192  tokens 3.316B  0.22 h
 2027-01-01 08:40  step 101213  checkpoint
 2027-01-01 08:40  step 101213  stopped
+2027-01-01 22:04  resuming from step 101213
+2027-01-01 22:04  parameters: 125,173,760
+2027-01-01 22:04  tokens: 5,545,125,030 train, device: mps
+2027-01-01 22:17  step 101300  train 2.0391  lr 0.000192  tokens 3.319B  0.20 h
+2027-01-01 22:20  step 101321  checkpoint
