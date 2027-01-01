@@ -3103,3 +3103,8 @@ step 6597  break for 15 minutes
 2027-01-01 06:39  step 101106  checkpoint
 2027-01-01 06:39  step 101106  break for 15 minutes
 2027-01-01 06:52  step 101106  stopped
+2027-01-01 08:25  resuming from step 101106
+2027-01-01 08:25  parameters: 125,173,760
+2027-01-01 08:25  tokens: 5,545,125,030 train, device: mps
+2027-01-01 08:38  step 101200  train 2.0461  lr 0.000192  tokens 3.316B  0.22 h
+2027-01-01 08:40  step 101213  checkpoint
