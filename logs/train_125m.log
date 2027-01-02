@@ -3209,3 +3209,4 @@ step 6597  break for 15 minutes
 2027-01-02 15:58  step 104324  break for 15 minutes
 2027-01-02 16:24  step 104400  train 2.0041  lr 0.000177  tokens 3.421B  1.18 h
 2027-01-02 16:28  step 104430  checkpoint
+2027-01-02 16:28  step 104430  stopped
